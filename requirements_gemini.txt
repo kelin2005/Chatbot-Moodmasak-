@@ -1,0 +1,18 @@
+# MoodMasak Chatbot - Gemini AI Version
+# Requirements
+
+# Core
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+
+# Google Gemini AI
+google-generativeai>=0.3.0
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# HTTP Requests
+requests>=2.31.0
+
+# Optional: Weather API
+# (OpenWeatherMap - free tier)
