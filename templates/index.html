@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoodMasak Chatbot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍳 MoodMasak Chatbot</h1>
+            <button id="resetBtn">Reset</button>
+        </header>
+
+        <div id="chatMessages" class="chat-box">
+            <div class="bot-msg">
+                <strong>MoodMasak:</strong> Halo! Ceritakan mood kamu hari ini, dan aku akan rekomendasikan resep yang cocok 😊
+            </div>
+        </div>
+
+        <form id="chatForm">
+            <input type="text" id="messageInput" placeholder="Ketik pesan..." required>
+            <button type="submit">Kirim</button>
+        </form>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
